@@ -8,7 +8,6 @@ This wiki is aimed at **server administrators** handling installation and config
 
 | Page | Audience |
 |---|---|
-| [Getting Started](Getting-Started) | Sysadmins - install and first-run setup |
 | [Configuration](Configuration) | Sysadmins - full config reference |
 | [Import/Export Guide](Home-Import-Export-Guide) | Sysadmins - migrating homes from other plugins |
 | [Building from Source](Building) | Developers - build instructions |
